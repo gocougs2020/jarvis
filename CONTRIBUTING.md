@@ -20,10 +20,10 @@ npm run dev
 Then:
 
 ```bash
-npm test
-npm run typecheck
-npm run lint
+npm run check   # lint, typecheck and the unit tests
 ```
+
+GitHub Actions runs the same checks on your pull request. Deployments run them again at the start of every Vercel build (`scripts/vercel-build.sh`).
 
 UI changes need a real pass in the browser, not only a compile.
 
