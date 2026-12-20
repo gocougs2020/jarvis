@@ -562,4 +562,6 @@ Local data (when `DATABASE_URL` is unset) lives under `.data/` and is gitignored
 | `npm run typecheck` | `tsc --noEmit`. Includes `agent/tools`, `lib`, and `agent/skills/user.ts`. Skill procedure folders are markdown (`SKILL.md`), not part of the TS program. |
 | `npm run lint` | ESLint (Next.js config) |
 | `npm test` | Vitest unit tests |
+| `npm run check` | Lint, typecheck and the unit tests. Run before pushing |
+| `npm run vercel-build` | What Vercel runs on every build, preview and production (`scripts/vercel-build.sh`, set in `vercel.json`): the three checks, then `npm run build`. The log names each check that failed, with the file and line |
 | `npm run eval` | `eve eval`. Workspace cases in `evals/` (answer-first, no invented prices, memory vs file). Needs `AI_GATEWAY_API_KEY` (same as `npm run dev`). Skill evals under `agent/skills/*/evals` remain for those skills. |
